@@ -15,7 +15,7 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 
-* Group id: com.fasterxml.jackson.datatyep
+* Group id: `com.fasterxml.jackson.datatype`
 * Artifact ids:
     * `jackson-datatype-jdk8`
     * `jackson-datatype-jsr310`
