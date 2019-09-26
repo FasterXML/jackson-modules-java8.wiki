@@ -6,9 +6,13 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.10
+    * [Datatypes](http://FasterXML.github.com/jackson-modules-java8/javadoc/datatypes/2.10/) ("Optional")
+    * [Date/Time](http://FasterXML.github.com/jackson-modules-java8/javadoc/datetime/2.10/) (JSR-310)
+    * [Parameter names](http://FasterXML.github.com/jackson-modules-java8/javadoc/parameter-names/2.10/)
 * 2.9
-    * [Datatypes](http://FasterXML.github.com/jackson-modules-java8/javadoc/datatypes/2.9/) ("Optional")
-    * [Date/Time](http://FasterXML.github.com/jackson-modules-java8/javadoc/datetime/2.9/) (JSR-310)
+    * [Datatypes](http://FasterXML.github.com/jackson-modules-java8/javadoc/datatypes/2.9/)
+    * [Date/Time](http://FasterXML.github.com/jackson-modules-java8/javadoc/datetime/2.9/)
     * [Parameter names](http://FasterXML.github.com/jackson-modules-java8/javadoc/parameter-names/2.9/)
 
 ## Artifacts
