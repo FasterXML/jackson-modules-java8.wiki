@@ -33,4 +33,4 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
     * `jackson-datatype-jsr310`
     * `jackson-module-parameter-names`
 
-New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/index.html), from which they are automatically copied (with an hour of delay) to the [Central Maven repository](http://repo1.maven.org/).
+New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/index.html), from which they are automatically copied (with an hour of delay) to the [Central Maven repository](https://repo1.maven.org/maven2/).
