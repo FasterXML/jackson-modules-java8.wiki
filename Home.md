@@ -6,6 +6,7 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.15+: published to [javadoc.io](https://javadoc.io/)
 * 2.14
     * [Datatypes](http://FasterXML.github.io/jackson-modules-java8/javadoc/datatypes/2.14/index.html) ("Optional")
     * [Date/Time](http://FasterXML.github.io/jackson-modules-java8/javadoc/datetime/2.14/) (JSR-310)
